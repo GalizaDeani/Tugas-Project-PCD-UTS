@@ -1,0 +1,109 @@
+/* ======== LATAR BELAKANG UTAMA ======== */
+/* ======== ATUR ULANG LATAR AGAR CSS MENGAMBIL ALIH ======== */
+html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"] {
+    background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364) !important;
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+/* ======== PANEL UTAMA ======== */
+.title-card {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.title-card h1 {
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* ======== KOTAK UPLOAD ======== */
+.stFileUploader {
+    position: relative;
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+/* ======== PANAH DI EMPAT SUDUT ======== */
+.stFileUploader::before,
+.stFileUploader::after,
+.stFileUploader span::before,
+.stFileUploader span::after {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+/* Kiri atas */
+.stFileUploader::before {
+    top: -10px;
+    left: -10px;
+    border-right: none;
+    border-bottom: none;
+}
+
+/* Kanan atas */
+.stFileUploader span::before {
+    top: -10px;
+    right: -10px;
+    border-left: none;
+    border-bottom: none;
+}
+
+/* Kiri bawah */
+.stFileUploader span::after {
+    bottom: -10px;
+    left: -10px;
+    border-right: none;
+    border-top: none;
+}
+
+/* Kanan bawah */
+.stFileUploader::after {
+    bottom: -10px;
+    right: -10px;
+    border-left: none;
+    border-top: none;
+}
+
+/* ======== FOOTER ======== */
+.footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 60px;
+    padding-bottom: 25px;
+}
+
+/* ======== TOMBOL STREAMLIT ======== */
+.stButton button {
+    background: linear-gradient(135deg, #6C63FF, #5A55F4);
+    border: none;
+    color: white;
+    border-radius: 12px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.stButton button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #5A55F4, #7A77FF);
+}

@@ -1,0 +1,64 @@
+/* Nama File: about.css */
+
+/* Background utama (konsisten dengan home.css) */
+.stApp {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Kartu Judul Utama (konsisten dengan home.css) */
+.title-card {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    margin: 40px auto 30px auto;
+    width: 80%;
+    max-width: 700px;
+    /* Beri jarak dari dropdown jika dropdown-nya fixed */
+    margin-top: 80px; 
+}
+
+/* Style untuk h1, h2, p, li dari file asli Anda */
+h1 {
+    color: #fff;
+}
+
+/* Wrapper baru untuk konten di bawah kartu judul */
+.about-content {
+    width: 80%;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.about-content h2 {
+    color: #fff;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.about-content p, .about-content li {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+/* Style untuk garis pemisah (horizontal rule) */
+.about-content hr {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.15);
+    margin: 35px 0; /* Memberi jarak antar bagian */
+}
+
+/* Style untuk footer (konsisten dengan home.css) */
+.footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-bottom: 30px; /* Beri jarak di bawah */
+    font-size: 0.9rem;
+    color: #ccc;
+}
